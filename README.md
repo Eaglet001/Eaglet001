@@ -15,11 +15,6 @@
 
 <br/>
 
-## 👋 About
-
-Most AI demos work in English, on clean data, with nobody watching. I build for the opposite: **Nigerian Pidgin mixed with English, Yoruba, Igbo and Hausa, messy real-world input, and users who need a straight answer.**
-
-That's why my best work sits where models meet that reality:
 
 - 🎙️ **Speech that understands how Nigerians actually talk.** SautiCivic Bridge won **1st Place at Sahara CodeSwitch Africa 2026** by benchmarking four ASR engines and teaching the system to *ask* when it isn't sure instead of guessing.
 - 🛒 **LLMs in production, not just notebooks.** At **Areaa**, I lead AI for a student marketplace: an AI Store Builder that cut listing time by **70%**, plus conversational search and stateful shopping agents.

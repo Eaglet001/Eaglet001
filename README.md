@@ -17,12 +17,16 @@
 
 ## 👋 About
 
-I'm an **AI Engineer** who designs, ships and maintains machine-learning systems that real people use. My work sits where **LLMs, retrieval and applied ML** meet practical problems in Nigeria and across Africa: marketplaces, credit access, safety, civic services and language.
+Most AI demos work in English, on clean data, with nobody watching. I build for the opposite: **Nigerian Pidgin mixed with English, Yoruba, Igbo and Hausa, messy real-world input, and users who need a straight answer.**
 
-- 🔭 **Now:** Lead AI Engineer at **Areaa**, building AI search, agents and generative listing pipelines for a student marketplace
-- 🏆 **Recently:** 1st Place at **Sahara CodeSwitch Africa 2026** with SautiCivic Bridge
-- 🧠 **Focus:** RAG · LLM agents · NLP for Nigerian languages · explainable ML · MLOps
-- 🤝 **Open to:** AI/ML engineering roles, collaborations and hackathon teams
+That's why my best work sits where models meet that reality:
+
+- 🎙️ **Speech that understands how Nigerians actually talk.** SautiCivic Bridge won **1st Place at Sahara CodeSwitch Africa 2026** by benchmarking four ASR engines and teaching the system to *ask* when it isn't sure instead of guessing.
+- 🛒 **LLMs in production, not just notebooks.** At **Areaa**, I lead AI for a student marketplace: an AI Store Builder that cut listing time by **70%**, plus conversational search and stateful shopping agents.
+- 🌍 **Language that doesn't get lost in translation.** My Yoruba, Igbo and Hausa translation pipeline took **1st at the DSN Bootcamp**.
+- 💳 **Models people can trust.** From explainable credit scoring with SHAP to a research-grading system built to be fairer to applicants, I care about *why* a model decides, not only what it predicts.
+
+🔭 **Now:** Lead AI Engineer at Areaa &nbsp;·&nbsp; 🧠 **Focus:** RAG, LLM agents, NLP for Nigerian languages, explainable ML, MLOps &nbsp;·&nbsp; 🤝 **Open to:** AI/ML engineering roles, collaborations and hackathon teams
 
 <br/>
 
@@ -101,6 +105,9 @@ Helps users understand **eviction notices, police invitations and demand letters
 
 - **Co-Founder & Community Lead**, CU Tech Haven
 - **Deputy Team Lead**, Data Science Nigeria, UNIBEN Campus Community
+- **Data Science Nigeria (DSN)**, AI Bootcamp 2025 and hackathons
+- **Data Fest Africa**
+- **Machine Learning Collective**
 
 <br/>
 

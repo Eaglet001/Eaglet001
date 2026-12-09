@@ -17,60 +17,53 @@
 
 <br/>
 
-## ABOUT
 
 My name is David Akhabue. I am an AI engineer with five years of experience in artificial intelligence, machine learning, natural language processing and cloud deployment. I also write technical articles and have co-authored research papers.
 
 <br/>
+HIGHLIGHTS
+<table width="100%"> <tr> <td align="center" width="25%"><b>★ ★ ★ ★ ★</b><br/><h3>1st Place</h3><sub>Sahara CodeSwitch<br/>Africa 2026</sub></td> <td align="center" width="25%"><b>★ ★ ★ ★ ★</b><br/><h3>1st Place</h3><sub>DSN AI Bootcamp 2025<br/>ML Hackathon</sub></td> <td align="center" width="25%"><b>★ ★ ★ ★</b><br/><h3>2nd Place</h3><sub>TOS Innovative<br/>Hackathon 2025</sub></td> <td align="center" width="25%"><b>★ ★ ★</b><br/><h3>3rd Place</h3><sub>DSN Car Price<br/>Prediction 2025</sub></td> </tr> </table> <br/>
+FEATURED PROJECTS
+SautiCivic Bridge  ·  1st Place, Sahara CodeSwitch Africa 2026
 
-## EXPERIENCE
+Voice-first civic-grievance intake for code-switched Nigerian Pidgin and English. It benchmarks four ASR engines and uses an abstain/clarify gate, so the system asks for clarification when it is unsure instead of guessing. Built with teammate Agoro Oluwatimilehin. Python FastAPI React PostgreSQL Whisper Sahara ASR  ·  Live demo  ·  Repository
 
-<table width="100%">
-<tr>
-<td width="22%"><b>2026 – Present</b></td>
-<td><b>Lead AI Engineer</b>, Areaa<br/><sub>AI search, shopping agents and a listing generator that cut listing time by 70%.</sub></td>
-</tr>
-<tr>
-<td><b>2025</b></td>
-<td><b>AI & Data Engineer</b>, University of Benin (DRID)<br/><sub>Hybrid AI and human research grading, rated 30% fairer.</sub></td>
-</tr>
-<tr>
-<td><b>2025</b></td>
-<td><b>Lead AI/ML Engineer</b>, AgroGemma<br/><sub>Multimodal farming assistant for text, voice and images.</sub></td>
-</tr>
-<tr>
-<td><b>2024 – 2025</b></td>
-<td><b>Lead AI/ML Engineer</b>, Alpha Consultancy<br/><sub>NLP Twitter bot that raised user interaction by 25%.</sub></td>
-</tr>
-</table>
+Machine Translation for Nigerian Languages  ·  1st Place, DSN Bootcamp Hackathon
 
-<br/>
+A fine-tuned NLLB model blended with Google Translate, reinforced with translation memory and fuzzy matching to improve Yoruba, Igbo and Hausa translation while keeping the output natural and faithful. NLLB Hugging Face PyTorch  ·  Repository
 
-## ACHIEVEMENTS
+LendraAI  ·  Credit access for African SMEs
 
-<table width="100%">
-<tr>
-<td width="22%" align="center"><b>★ ★ ★ ★ ★</b></td>
-<td><b>1st Place</b>, Sahara CodeSwitch Africa 2026</td>
-</tr>
-<tr>
-<td align="center"><b>★ ★ ★ ★ ★</b></td>
-<td><b>1st Place</b>, Data Science Nigeria AI Bootcamp 2025 ML Hackathon</td>
-</tr>
-<tr>
-<td align="center"><b>★ ★ ★ ★</b></td>
-<td><b>2nd Place</b>, TOS Innovative Hackathon 2025</td>
-</tr>
-<tr>
-<td align="center"><b>★ ★ ★</b></td>
-<td><b>3rd Place</b>, Data Science Nigeria Car Price Prediction Hackathon 2025</td>
-</tr>
-<tr>
-<td align="center"><b>★ ★</b></td>
-<td><b>Top 5</b>, Lagos City Impact Hackathon 2025</td>
-</tr>
-</table>
+Credit scoring from alternative transaction data: explainable XGBoost with SHAP, LSTM six-month cash-flow forecasts, and a Llama 3 (Groq) advisor for lending and growth guidance. XGBoost SHAP LSTM Llama 3 Groq  ·  Repository
+
+StaySafeNG  ·  5th Place, Lagos City Impact Hackathon
+
+Real-time security intelligence that combines citizen reports, social signals and verified news. LLMs detect and deduplicate incidents, safety scores drive routing, and a RAG chatbot gives verified guidance. Hosted locally for NDPA 2023 compliance. LLMs RAG Geo-fencing  ·  Repository
+
+CivicLens AI  ·  Legal documents in plain language
+
+Helps users understand eviction notices, police invitations and demand letters. OCR and LLMs read each clause, summarise it in plain language and draft a response letter under Nigerian law. OCR LLMs  ·  Repository
 
 <br/>
+EXPERIENCE
+<table width="100%"> <tr> <td width="22%"><b>2026 – Present</b></td> <td><b>Lead AI Engineer</b>, Areaa<br/><sub>Built the AI Store Builder, which cut listing time by 70%, and Smart Search with stateful shopping agents.</sub></td> </tr> <tr> <td><b>2025</b></td> <td><b>AI & Data Engineer</b>, University of Benin (DRID)<br/><sub>Hybrid AI and human research grading, rated 30% fairer. Helped open access to 500+ faculty outputs.</sub></td> </tr> <tr> <td><b>2025</b></td> <td><b>Lead AI/ML Engineer</b>, AgroGemma<br/><sub>RAG-based multimodal assistant for text, voice and image input.</sub></td> </tr> <tr> <td><b>2024 – 2025</b></td> <td><b>Lead AI/ML Engineer</b>, Alpha Consultancy<br/><sub>NLP Twitter bot with machine unlearning. Interactions rose by 25%.</sub></td> </tr> </table> <br/>
+TECH STACK
+<div align="center"> <img src="https://skillicons.dev/icons?i=python,c,go,pytorch,sklearn,pandas,numpy,docker,aws,gcp,git,github,jupyter&theme=dark" alt="Core stack"/>
+
+<br/><br/>
+
+Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image
+
+</div> <br/>
+COMMUNITY
+Co-Founder & Community Lead, CU Tech Haven
+Deputy Team Lead, Data Science Nigeria, UNIBEN Campus Community
+Data Science Nigeria (DSN)  ·  Data Fest Africa  ·  Machine Learning Collective
+<br/>
+GITHUB ACTIVITY
+<div align="center"> <img src="https://github-readme-stats-fast.vercel.app/api?username=Eaglet001&show_icons=true&hide_border=true&bg_color=0B1220&title_color=38BDF8&icon_color=38BDF8&text_color=E5E7EB&include_all_commits=true&count_private=true" alt="GitHub stats" height="170"/> <img src="https://github-readme-streak-stats.herokuapp.com/?user=Eaglet001&hide_border=true&background=0B1220&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E5E7EB&dates=94A3B8&stroke=1E293B&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Streak" height="170"/> </div> <br/>
+CONTACT
+
+daviesakhs009@gmail.com  ·  LinkedIn  ·  Portfolio
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0B1220,45:1D4ED8,100:06B6D4&section=footer" width="100%" alt=""/>

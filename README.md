@@ -29,78 +29,77 @@ Beyond building, I **write technical articles**, **co-author research papers**, 
 
 <br/>
 
-## 🏆 Milestones
+## 🔬 Research Interests
 
-<div align="center">
-
-*Building AI that speaks our languages, understands our context, and works for our people.*
-
-</div>
-
-```text
-🥇  2026  ──  1st Place  ·  Sahara CodeSwitch Africa
-              Voice AI for code-switched Nigerian Pidgin and English
-
-🥇  2025  ──  1st Place  ·  Data Science Nigeria AI Bootcamp ML Hackathon
-              Machine translation for Yoruba, Igbo and Hausa
-
-🥈  2025  ──  2nd Place  ·  TOS Innovative Hackathon
-
-🥉  2025  ──  3rd Place  ·  DSN Car Price Prediction Hackathon
-```
+My work sits at the intersection of **artificial intelligence, NLP and robotics**. I'm drawn to language technology for African languages and code-switched speech, **edge AI** that runs on resource-constrained hardware, and **electric vehicles (EV)** as an emerging area for intelligent systems. I also research how generative AI is reshaping **assessment and learning in engineering education**, and how **federated learning** behaves in the small-client settings where real deployments begin.
 
 <br/>
 
 ## 🚀 Featured Projects
 
-### 🎙️ SautiCivic Bridge &nbsp;·&nbsp; 🥇 1st Place, Sahara CodeSwitch Africa 2026
-Voice-first civic-grievance intake for **code-switched Nigerian Pidgin and English**.
-- Benchmarks **four ASR engines** to find the most reliable transcription for real-world, mixed-language speech.
-- Uses an **abstain/clarify gate**: when confidence is low, the system asks the citizen to clarify instead of guessing.
-- Built with teammate [Agoro Oluwatimilehin](https://github.com/).
+### 🤖 Federated Anomaly Detection on Edge Devices &nbsp;·&nbsp; 🏆 Best Poster, Deep Learning Indaba 2026
+**Problem:** FedAvg is assumed to beat local training on edge devices, but that assumption is untested in the minimal-client regime (2–3 physical devices) where most real deployments start.  
+**Solution:** Controlled experiments on real heterogeneous hardware (Raspberry Pi 4 ARM64 + x86_64 gateway), comparing local-only, centralized and FedAvg on system-telemetry anomaly detection, then isolating client count from heterogeneity with a sub-client sweep.  
+**Finding:** FedAvg fails at 2 clients (0.789 F1 vs. 0.895 centralized) and peaks at round 5 before degrading. Client count, not data heterogeneity, is the causal variable; above roughly 6 clients FedAvg recovers and wins.  
+**Stack:** `Federated Learning` `FedAvg` `CNN-LSTM` `Raspberry Pi` `Edge AI` `PyTorch` `Python`
 
-`Python` `FastAPI` `React` `PostgreSQL` `Whisper` `Sahara ASR` &nbsp;·&nbsp; [Live demo](#) &nbsp;·&nbsp; [Repository](#)
+---
+
+### 🛒 Areaa AI Platform: AI Store Builder, Smart Search &amp; Ask Areaa
+**Problem:** Student sellers lose hours writing listings, and shoppers struggle to find, compare and decide on products in a fast-growing campus marketplace.  
+**Solution:** Led design and deployment of a generative AI pipeline that turns raw product titles into production-ready listings (validation, context retrieval, prompt engineering, structured output), plus conversational search with multi-signal re-ranking, result diversification and stateful AI agents for recommendation, comparison and shopping assistance.  
+**Impact:** Cut listing creation time by **70%**.  
+**Stack:** `LLMs` `RAG` `AI Agents` `FastAPI` `Python`
+
+---
+
+### 🎙️ SautiCivic Bridge &nbsp;·&nbsp; 🥇 1st Place, Sahara CodeSwitch Africa 2026
+**Problem:** Citizens report civic grievances in code-switched Nigerian Pidgin and English, which standard speech systems mishear and then act on wrongly.  
+**Solution:** A voice-first intake system that benchmarks four ASR engines and uses an abstain/clarify gate, so it asks for clarification when unsure instead of guessing. Built with teammate Agoro Oluwatimilehin.  
+**Impact:** Won 1st place and made voice reporting more reliable for code-switched speech.  
+**Stack:** `Python` `FastAPI` `React` `PostgreSQL` `Whisper` `Sahara ASR`
 
 ---
 
 ### 🌍 Machine Translation for Nigerian Languages &nbsp;·&nbsp; 🥇 1st Place, DSN Bootcamp Hackathon
-A translation framework that improves **Yoruba, Igbo and Hausa** output while keeping it natural and faithful.
-- Fine-tuned **NLLB** model blended with Google Translate (a reinforcement-by-blending strategy).
-- **Translation memory and fuzzy matching** improve accuracy and preserve contextual naturalness.
-- Literal-fidelity reinforcement alongside data-driven fine-tuning for quality and efficiency.
-
-`NLLB` `Hugging Face` `PyTorch` &nbsp;·&nbsp; [Repository](#)
+**Problem:** Off-the-shelf translation is unreliable for Yoruba, Igbo and Hausa and often loses natural meaning.  
+**Solution:** A fine-tuned NLLB model blended with Google Translate, reinforced with translation memory, fuzzy matching and literal-fidelity reinforcement.  
+**Impact:** Improved Yoruba, Igbo and Hausa translations while keeping output natural, faithful and fast, securing first place.  
+**Stack:** `NLLB` `Hugging Face` `PyTorch` `Fuzzy Matching`
 
 ---
 
-### 💳 LendraAI &nbsp;·&nbsp; Credit access for African SMEs
-A financial intelligence platform that uses **alternative transaction data** to assess risk where traditional credit history is missing.
-- **Explainable credit scoring** with XGBoost and SHAP for transparent, real-time risk evaluation and loan pre-approval recommendations.
-- **LSTM cash-flow forecasting** that generates six-month revenue projections.
-- **AI financial advisor** powered by Llama 3 (Groq) for growth insights, financial guidance and lending recommendations.
-
-`XGBoost` `SHAP` `LSTM` `Llama 3` `Groq` &nbsp;·&nbsp; [Repository](#)
+### 💳 LendraAI &nbsp;·&nbsp; Credit Access for African SMEs
+**Problem:** Many African SMEs lack formal credit history, so lenders cannot assess their risk.  
+**Solution:** Credit scoring from alternative transaction data with explainable XGBoost and SHAP, LSTM six-month cash-flow forecasts, and a Llama 3 (Groq) advisor for lending and growth guidance.  
+**Impact:** Transparent real-time risk evaluation and loan pre-approval recommendations, with forward-looking revenue projections.  
+**Stack:** `XGBoost` `SHAP` `LSTM` `Llama 3` `Groq`
 
 ---
 
 ### 🛡️ StaySafeNG &nbsp;·&nbsp; 5th Place, Lagos City Impact Hackathon
-Real-time security intelligence addressing kidnappings, violent attacks and mobility risks in Nigeria.
-- Aggregates **citizen reports, social signals and verified news** into one threat-intelligence view.
-- **LLMs detect, verify and deduplicate incidents** to reduce misinformation.
-- **Safety Scores** for roads and locations drive safety-weighted routing; **dynamic geo-fenced alerts** warn users of nearby threats.
-- **RAG chatbot** delivers verified guidance, travel advisories and emergency protocols.
-- Locally hosted, privacy-aware architecture for **NDPA 2023 compliance**.
-
-`LLMs` `RAG` `Geo-fencing` &nbsp;·&nbsp; [Repository](#)
+**Problem:** Kidnappings, violent attacks and mobility risks in Nigeria, with scattered and often unverified information.  
+**Solution:** A real-time intelligence platform combining citizen reports, social signals and verified news. LLMs detect and deduplicate incidents, Safety Scores drive safety-weighted routing, geo-fenced alerts warn nearby users, and a RAG chatbot gives verified guidance. Hosted locally for NDPA 2023 compliance.  
+**Impact:** Proactive travel risk avoidance with less misinformation.  
+**Stack:** `LLMs` `RAG` `Geo-fencing`
 
 ---
 
-### ⚖️ CivicLens AI &nbsp;·&nbsp; Legal documents in plain language
-Helps people understand and respond to **eviction notices, police invitations and demand letters**.
-- **OCR + LLMs** extract text, analyse each clause and summarise it in clear, actionable language.
-- **Automated drafting** of response letters tailored to Nigerian law, lowering the barrier to legal defence.
+### ⚖️ CivicLens AI &nbsp;·&nbsp; Legal Documents in Plain Language
+**Problem:** Eviction notices, police invitations and demand letters are hard to understand, which makes legal defence out of reach for many people.  
+**Solution:** OCR and LLMs read each clause, summarise it in plain language and draft a response letter under Nigerian law.  
+**Impact:** Lowers the barrier to understanding and responding to legal documents.  
+**Stack:** `OCR` `LLMs` `Python`
 
-`OCR` `LLMs` &nbsp;·&nbsp; [Repository](#)
+---
+
+### 🎓 Hybrid AI + Human Research Grading &nbsp;·&nbsp; University of Benin (DRID)
+**Problem:** Research assessment is slow and uneven across evaluators.  
+**Solution:** A hybrid NLP grading framework combining AI and human evaluators, with ML models for originality, methodological soundness and impact. Also contributed to the institutional Research Repository System.  
+**Impact:** Assessment fairness improved by **30%**; access widened to **500+** faculty research outputs.  
+**Stack:** `NLP` `Machine Learning` `Python`
+
+🗂️ **See all projects →** [github.com/Eaglet001](https://github.com/Eaglet001?tab=repositories)
 
 <br/>
 
@@ -111,66 +110,97 @@ Helps people understand and respond to **eviction notices, police invitations an
     <td width="22%"><b>02/2026 – Present</b><br/><sub>Lagos, Nigeria</sub></td>
     <td><b>Lead AI Engineer</b>, Areaa<br/>
     <sub>• Architected and deployed production-grade AI systems for a student marketplace, leading system design, LLM integration and deployment.<br/>
-    • <b>AI Store Builder:</b> generative pipeline that turns raw product titles into production-ready listings (validation, context retrieval, prompt engineering, structured output), <b>cutting listing time by 70%</b>.<br/>
-    • <b>Smart Search &amp; Ask Areaa:</b> conversational search with multi-signal re-ranking, result diversification and stateful AI agents for search, recommendation, comparison and shopping assistance.</sub></td>
+    • Built the AI Store Builder (<b>70% faster listings</b>), Smart Search and Ask Areaa with stateful AI agents.</sub></td>
   </tr>
   <tr>
     <td><b>05/2025 – 06/2025</b><br/><sub>Lagos, Nigeria</sub></td>
     <td><b>Lead AI/ML Engineer</b>, AgroGemma<br/>
-    <sub>• Led the design of a <b>RAG-based multimodal assistant</b> that accepts text, voice and image input to give farmers quick agricultural support.</sub></td>
+    <sub>• Led design of a <b>RAG-based multimodal assistant</b> taking text, voice and image input for quick agricultural support.</sub></td>
   </tr>
   <tr>
     <td><b>03/2025 – 08/2025</b><br/><sub>Benin, Nigeria</sub></td>
     <td><b>AI &amp; Data Engineer</b>, University of Benin (DRID)<br/>
-    <sub>• Built a <b>hybrid NLP research-grading framework</b> combining AI and human evaluators, improving assessment fairness by <b>30%</b>.<br/>
-    • Designed ML models to evaluate originality, methodological soundness and impact of submissions.<br/>
-    • Contributed to the institutional Research Repository System, widening access to <b>500+ faculty research outputs</b>.</sub></td>
+    <sub>• Built a hybrid NLP research-grading framework (<b>30% fairer</b>) and contributed to a repository serving <b>500+</b> faculty outputs.</sub></td>
   </tr>
   <tr>
     <td><b>12/2024 – 01/2025</b><br/><sub>Lagos, Nigeria</sub></td>
     <td><b>Lead AI/ML Engineer</b>, Alpha Consultancy<br/>
-    <sub>• Built and maintained <b>Remus</b>, an AI Twitter bot using NLP and trend analysis for continuous engagement.<br/>
-    • Implemented a <b>machine-unlearning</b> framework enabling adaptive personality shifts.<br/>
-    • Designed data-driven feedback loops that <b>raised interaction rates by 25%</b>.</sub></td>
+    <sub>• Built <b>Remus</b>, an NLP Twitter bot with a machine-unlearning framework, and feedback loops that <b>raised interactions by 25%</b>.</sub></td>
   </tr>
 </table>
 
 <br/>
 
-## 🧰 Tech Stack
+## 🛠️ Tech Stack
+
+**Languages**<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
+
+**AI / ML / Deep Learning**<br/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit--learn"/> <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging_Face"/> <img src="https://img.shields.io/badge/XGBoost-EB5E28?style=flat-square" alt="XGBoost"/> <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" alt="FAISS"/> <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow"/> <img src="https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=black" alt="Weights_%26_Biases"/>
+
+**Cloud &amp; MLOps**<br/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"/> <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="GCP"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render"/> <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" alt="Railway"/> <img src="https://img.shields.io/badge/CI/CD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD"/>
+
+**Data &amp; Visualization**<br/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib"/> <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" alt="Seaborn"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power_BI"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
+
+<br/>
+
+## 🏆 Awards &amp; Recognition
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,go,pytorch,sklearn,pandas,numpy,docker,aws,gcp,git,github,jupyter&theme=dark" alt="Core stack"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow"/>
-<img src="https://img.shields.io/badge/Weights_&_Biases-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=black" alt="Weights and Biases"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+*5-time podium finisher in AI and data science competitions.*
 
 </div>
 
+| | Achievement |
+| :-: | :-- |
+| 🏆 | **Deep Learning Indaba 2026:** Best Poster Award, *Does Federated Learning Need a Crowd?* (Poster GP-80) |
+| 🥇 | **Sahara CodeSwitch Africa 2026:** 1st Place, SautiCivic Bridge |
+| 🥇 | **Data Science Nigeria AI Bootcamp 2025 ML Hackathon:** 1st Place |
+| 🥈 | **TOS Innovative Hackathon 2025:** 2nd Place |
+| 🥉 | **Data Science Nigeria Car Price Prediction Hackathon 2025:** 3rd Place |
+| 🏅 | **Lagos City Impact Hackathon 2025:** 5th Place (4th Runner-Up), StaySafeNG |
+
 <br/>
 
-## 📚 Research & Writing
+## 🎓 Certifications
 
-- **Federated learning:** co-authored work using a CNN-LSTM model, presented as a poster at **Deep Learning Indaba 2026**.
+| Certificate | Provider |
+| :-- | :-- |
+| Introduction to Machine Learning | Kaggle / DataCamp |
+| Introduction to Deep Learning | Kaggle / DataCamp |
+| Data Visualization | Kaggle / DataCamp |
+| Data Analysis | Kaggle / DataCamp |
+
+<br/>
+
+## 📚 Research Papers
+
+- **Does Federated Learning Need a Crowd?** &nbsp;·&nbsp; 🏆 Best Poster, Deep Learning Indaba 2026. Federated anomaly detection on real edge hardware (CNN-LSTM), co-authored with Daniel Akhabue.
 - **Does the Fix Hold? Re-Auditing GenAI-Resistant Redesigns of Engineering Assessment Tasks**
 - **Whose Reasoning Counts? Detecting Authentic Student Understanding Through AI-Assisted Analysis of Reasoning and Prompt Evidence in Engineering Education**
-- **Technical writing:** articles on AI engineering, applied ML and building for African contexts. See my [portfolio](https://david-akhabue-portfolio.vercel.app) for the full list.
 
 <br/>
 
-## 🤝 Community & Leadership
+## ✍️ Technical Writing
 
-- **Co-Founder & Community Lead**, CU Tech Haven
-- **Deputy Team Lead**, Data Science Nigeria, UNIBEN Campus Community
+**Plug &amp; Play: a series on building AI products** (Medium, [@daviesakhs01](https://medium.com/@daviesakhs01))
+
+1. [A Series: Plug and Play](https://medium.com/@daviesakhs01/a-series-plug-and-play-7bf5a513dc43)
+2. [Into the Latent Space (Ep. 2)](https://medium.com/@daviesakhs01/plug-and-play-into-the-latent-space-ep-2-3581c6684d8c)
+3. [When Agents Learn to Loop (Ep. 3)](https://medium.com/@daviesakhs01/plug-play-when-agents-learn-to-loop-ep3-bc433b447251)
+4. [Building AI Products People Actually Use (Ep. 4)](https://medium.com/@daviesakhs01/plug-play-building-ai-products-people-actually-use-c3c4778a6bd7)
+
+<br/>
+
+## 🤝 Community &amp; Teaching
+
+- **Co-Founder &amp; Community Lead**, CU Tech Haven
+- **Deputy Team Lead (Assistant Lead)**, Data Science Nigeria, UNIBEN Campus Community
+- **Teaching:** taught data science and machine learning using Kaggle
 - Active in: Data Science Nigeria (DSN) · Data Fest Africa · Machine Learning Collective
 
 <br/>
@@ -188,9 +218,9 @@ Helps people understand and respond to **eviction notices, police invitations an
 
 ## 📬 Let's Connect
 
-I'm open to collaborations on applied AI, NLP for African languages, and research.
+I'm open to collaborations on applied AI, NLP for African languages, robotics and research.
 
-📧 [daviesakhs009@gmail.com](mailto:daviesakhs009@gmail.com) &nbsp;·&nbsp; 💼 [LinkedIn](https://linkedin.com/in/david-akhabue) &nbsp;·&nbsp; 🌐 [Portfolio](https://david-akhabue-portfolio.vercel.app) &nbsp;·&nbsp; 📊 [Kaggle](https://kaggle.com/akhabuedavid)
+📧 [daviesakhs009@gmail.com](mailto:daviesakhs009@gmail.com) &nbsp;·&nbsp; 💼 [LinkedIn](https://linkedin.com/in/david-akhabue) &nbsp;·&nbsp; 🌐 [Portfolio](https://david-akhabue-portfolio.vercel.app) &nbsp;·&nbsp; 📊 [Kaggle](https://kaggle.com/akhabuedavid) &nbsp;·&nbsp; ✍️ [Medium](https://medium.com/@daviesakhs01) &nbsp;·&nbsp; 🐙 [GitHub](https://github.com/Eaglet001)
 
 <br/>
 

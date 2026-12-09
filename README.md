@@ -15,17 +15,28 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:1D4ED8,100:06B6D4" width="100%" alt=""/>
 
+<div align="center">
+
+### AI Engineer · Data Scientist · Robotics Enthusiast · Researcher · 5x Hackathon Winner
+
+
+</div>
+
 <br/>
 
-## 👋 About Me
+## 👤 About Me
 
-I'm **David Akhabue**, an AI Engineer based in **Lagos, Nigeria**, with five years of experience across artificial intelligence, machine learning, natural language processing and cloud deployment.
+I'm an **AI Engineer, Machine Learning Engineer and Data Scientist** based in **Lagos, Nigeria**, with ** years of experience** building and deploying production AI systems across e-commerce, fintech, agritech, civic tech, education and security.
 
-I build **production-grade AI systems** that solve real problems for African users: LLM-powered products, retrieval and agent pipelines, speech and translation systems for Nigerian languages, and explainable ML for finance. I lead system design end to end, from data and modelling to API and deployment.
+I specialize in the full AI lifecycle: from **data engineering and model training** to **LLMs, RAG, agents and speech/NLP systems**, deployed on cloud and MLOps pipelines. I don't just build models; I build systems that people can trust.
 
-Beyond building, I **write technical articles**, **co-author research papers**, and **grow communities**: I co-founded CU Tech Haven and serve as Deputy Team Lead for Data Science Nigeria's UNIBEN campus community.
-
-> **Currently:** Lead AI Engineer at [Areaa](https://github.com/Eaglet001), a student marketplace built for Nigerian universities.
+- 🏆 **5x Hackathon Winner:** including 1st Place at Sahara CodeSwitch Africa 2026 and the Data Science Nigeria AI Bootcamp 2025 ML Hackathon
+- 🔬 **Researcher:** Best Poster at Deep Learning Indaba 2026, plus papers on GenAI in engineering education EDUCOON 2027
+- 🚀 **Lead AI Engineer at [Areaa](https://github.com/Eaglet001):** shipping AI Store Builder, Smart Search and Ask Areaa for a student marketplace built for Nigerian universities
+- 🌍 **NLP for African languages:** machine translation for Yoruba, Igbo and Hausa, and voice AI for code-switched Nigerian Pidgin
+- 🤖 **Robotics Enthusiast:** exploring the intersection of AI, perception and edge intelligence
+- 🤝 **Community Builder:** Co-Founder of CU Tech Haven and Deputy Team Lead at Data Science Nigeria, UNIBEN
+- ✍️ **Writer:** I write about building AI products in the [Plug & Play series on Medium](https://medium.com/@daviesakhs01)
 
 <br/>
 
@@ -133,6 +144,14 @@ My work sits at the intersection of **artificial intelligence, NLP and robotics*
 
 ## 🛠️ Tech Stack
 
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,c,go,pytorch,sklearn,pandas,numpy,docker,aws,gcp,git,github,jupyter&theme=dark" alt="Core stack"/>
+
+</div>
+
+<br/>
+
 **Languages**<br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
 
@@ -151,7 +170,7 @@ My work sits at the intersection of **artificial intelligence, NLP and robotics*
 
 <div align="center">
 
-*5-time podium finisher in AI and data science competitions.*
+*5x hackathon winner and podium finisher.*
 
 </div>
 
@@ -163,17 +182,6 @@ My work sits at the intersection of **artificial intelligence, NLP and robotics*
 | 🥈 | **TOS Innovative Hackathon 2025:** 2nd Place |
 | 🥉 | **Data Science Nigeria Car Price Prediction Hackathon 2025:** 3rd Place |
 | 🏅 | **Lagos City Impact Hackathon 2025:** 5th Place (4th Runner-Up), StaySafeNG |
-
-<br/>
-
-## 🎓 Certifications
-
-| Certificate | Provider |
-| :-- | :-- |
-| Introduction to Machine Learning | Kaggle / DataCamp |
-| Introduction to Deep Learning | Kaggle / DataCamp |
-| Data Visualization | Kaggle / DataCamp |
-| Data Analysis | Kaggle / DataCamp |
 
 <br/>
 

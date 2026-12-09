@@ -29,16 +29,25 @@ Beyond building, I **write technical articles**, **co-author research papers**, 
 
 <br/>
 
-## 🏆 Highlights
+## 🏆 Milestones
 
-<table width="100%">
-  <tr>
-    <td align="center" width="25%"><b>★ ★ ★ ★ ★</b><br/><h3>1st Place</h3><sub>Sahara CodeSwitch<br/>Africa 2026</sub></td>
-    <td align="center" width="25%"><b>★ ★ ★ ★ ★</b><br/><h3>1st Place</h3><sub>DSN AI Bootcamp 2025<br/>ML Hackathon</sub></td>
-    <td align="center" width="25%"><b>★ ★ ★ ★</b><br/><h3>2nd Place</h3><sub>TOS Innovative<br/>Hackathon 2025</sub></td>
-    <td align="center" width="25%"><b>★ ★ ★</b><br/><h3>3rd Place</h3><sub>DSN Car Price<br/>Prediction 2025</sub></td>
-  </tr>
-</table>
+<div align="center">
+
+*Building AI that speaks our languages, understands our context, and works for our people.*
+
+</div>
+
+```text
+🥇  2026  ──  1st Place  ·  Sahara CodeSwitch Africa
+              Voice AI for code-switched Nigerian Pidgin and English
+
+🥇  2025  ──  1st Place  ·  Data Science Nigeria AI Bootcamp ML Hackathon
+              Machine translation for Yoruba, Igbo and Hausa
+
+🥈  2025  ──  2nd Place  ·  TOS Innovative Hackathon
+
+🥉  2025  ──  3rd Place  ·  DSN Car Price Prediction Hackathon
+```
 
 <br/>
 
@@ -149,20 +158,11 @@ Helps people understand and respond to **eviction notices, police invitations an
 
 <br/>
 
-| Area | Tools & Concepts |
-| :-- | :-- |
-| **Languages** | Python · SQL · C · Go |
-| **ML & Data** | PyTorch · scikit-learn · XGBoost · SHAP · LSTM · Pandas · NumPy · Matplotlib · Seaborn |
-| **LLMs & NLP** | Hugging Face · NLLB · Whisper · Llama 3 (Groq) · RAG · FAISS · prompt engineering · OCR · machine unlearning |
-| **Agents & Search** | Stateful AI agents · conversational search · multi-signal re-ranking · result diversification |
-| **Deployment & MLOps** | Docker · AWS · GCP · Render · Railway · CI/CD · model monitoring · MLflow · Weights & Biases |
-| **Tools** | Git · GitHub · Jupyter · Streamlit · Power BI |
-
-<br/>
-
 ## 📚 Research & Writing
 
-- **Research:** co-authored work on federated learning with a CNN-LSTM model, presented as a poster at **Deep Learning Indaba 2026**.
+- **Federated learning:** co-authored work using a CNN-LSTM model, presented as a poster at **Deep Learning Indaba 2026**.
+- **Does the Fix Hold? Re-Auditing GenAI-Resistant Redesigns of Engineering Assessment Tasks**
+- **Whose Reasoning Counts? Detecting Authentic Student Understanding Through AI-Assisted Analysis of Reasoning and Prompt Evidence in Engineering Education**
 - **Technical writing:** articles on AI engineering, applied ML and building for African contexts. See my [portfolio](https://david-akhabue-portfolio.vercel.app) for the full list.
 
 <br/>
